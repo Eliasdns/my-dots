@@ -160,6 +160,8 @@ bindkey "^[y" yank-pop
 #alias -s txt='vim'
 
 # --- Commands ---
+# autoload -U compinit && compinit
+
 # Depends: zoxide
 [ -n "$(which zoxide)" ] && eval "$(zoxide init zsh)"
 
@@ -168,6 +170,10 @@ bindkey "^[y" yank-pop
 # [ -n "$(which mise)" ] && eval "$(mise activate zsh)"
 # It’s already done by '../bash/bashrc.d/mise_shims_path.sh'
 # [ -n "$(which mise)" ] && eval "$(mise activate zsh --shims)"
+
+# # Depends: gitea-cli
+# [ -n "$(which gt)" ] && source <(gt completion zsh)
+
 
 # --- Load Others ---
 # --- zshrc.d:
