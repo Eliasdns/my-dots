@@ -19,6 +19,9 @@ fi
 # if [ ! -z $(uname -r | grep microsoft) ]; then
 if (uname -r | grep -qi 'microsoft'); then 
     [ -r "$dir/_wsl.sh" ] && source "$dir/_wsl.sh"
+# Is't WSL:
+else
+    [ -r "$dir/_not_wsl.zsh" ] && source "$dir/_not_wsl.zsh"
 fi
 
 # unset dir
