@@ -97,6 +97,7 @@ alias ctree='tree -I ".git|.venv|venv" -a -L'
 # Depends: tmux
 alias t='tmux'
 alias tmux_a='tmux new -A -s default'
+alias tmux_ag='tmux new-session -A -s agents'
 # alias tmux_new='tmux has-session -t default && tmux new || tmux new -s default'
 alias tmux_new='tmux a -t default \; new-window || tmux new -s default'
 alias tmux_atualizar='~/.tmux/plugins/tpm/bin/install_plugins; ~/.tmux/plugins/tpm/bin/clean_plugins; ~/.tmux/plugins/tpm/bin/update_plugins all'
