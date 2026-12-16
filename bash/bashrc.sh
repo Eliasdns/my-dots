@@ -147,6 +147,9 @@ alias m='mise'
 alias mr='mise run'
 alias mx='mise exec --'
 
+# Depends: antigravity-cli
+alias agyy='agy --dangerously-skip-permissions'
+
 # Pentest:
 # Depends: metasploit
 alias msfc='sudo service postgresql start && sudo msfdb init; sudo msfdb start; sudo msfd && sudo msfconsole'
