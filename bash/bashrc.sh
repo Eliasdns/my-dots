@@ -142,7 +142,7 @@ alias d="docker"
 # Depends: pip
 alias pip-atualizar='pip list --format=freeze | cut -d= -f1 | xargs -n1 pip install -U'
 
-# mise
+# Depends: mise
 alias m='mise'
 alias mr='mise run'
 alias mx='mise exec --'
